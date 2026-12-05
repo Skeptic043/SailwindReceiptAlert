@@ -1,3 +1,5 @@
+![Sailwind Receipt Alert icon](https://raw.githubusercontent.com/Skeptic043/SailwindReceiptAlert/main/icon.png)
+
 # Sailwind Receipt Alert
 
 Get a brief reminder or automatically collect a waiting trade receipt when you walk away from a port's trade and mission desk.
