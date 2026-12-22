@@ -16,6 +16,8 @@ public sealed class ReceiptZone : MonoBehaviour
     {
         GameObject zone = new GameObject("Receipt Alert Zone");
         zone.SetActive(false);
+        // Ignore Raycast. The game's pointer skips this layer, so the zone never blocks a click; it still meets the player.
+        zone.layer = 2;
         zone.transform.SetParent(desk, false);
 
         Vector3 scale = desk.lossyScale;

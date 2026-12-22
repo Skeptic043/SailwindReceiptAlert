@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+### Fixed
+- Fixed clicks being blocked when just outside of the alert zone and facing the PortDude
+
 ## 1.1.1
 
 ### Changed

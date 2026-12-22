@@ -10,7 +10,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string Id = "skeptic043.sailwind.receiptalert";
     public const string Name = "Sailwind Receipt Alert";
-    public const string Version = "1.1.1";
+    public const string Version = "1.1.2";
 
     internal const string ReminderText = "Don't forget your trade receipt!";
     internal const string CollectedText = "Trade receipt collected!";
